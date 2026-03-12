@@ -17,10 +17,10 @@ const S = {
 const naira = n => `₦${Number(n).toLocaleString()}`;
 
 const RESTAURANTS = [
-  { id: 1, name: "Campus Bites", category: "Local & Rice", rating: 4.5, deliveryTime: "20–30", fee: 500, emoji: "🍛", tag: "Rice", description: "Student favorites, always fresh and affordable.", open: true },
+  { id: 1, name: "SBTS Campus Bites", category: "Local & Rice", rating: 4.5, deliveryTime: "20–30", fee: 500, emoji: "🍛", tag: "Rice", description: "Student favorites, always fresh and affordable.", open: true },
   { id: 2, name: "Modaa's Kitchen", category: "Traditional", rating: 4.8, deliveryTime: "25–40", fee: 300, emoji: "🍲", tag: "Soup", description: "Authentic Enugu home cooking you can't resist.", open: true },
-  { id: 3, name: "Royal Bar & Grill", category: "Grill & Drinks", rating: 4.3, deliveryTime: "30–45", fee: 700, emoji: "🥩", tag: "Grill", description: "Premium grills, cold drinks, premium vibes.", open: true },
-  { id: 4, name: "City Chop House", category: "Fast Food", rating: 4.1, deliveryTime: "15–25", fee: 400, emoji: "🍗", tag: "Fast Food", description: "Quick chops for your busiest days.", open: true },
+  { id: 3, name: "DBI Royal Bar & Grill", category: "Grill & Drinks", rating: 4.3, deliveryTime: "30–45", fee: 700, emoji: "🥩", tag: "Grill", description: "Premium grills, cold drinks, premium vibes.", open: true },
+  { id: 4, name: "ICBM City Chop House", category: "Fast Food", rating: 4.1, deliveryTime: "15–25", fee: 400, emoji: "🍗", tag: "Fast Food", description: "Quick chops for your busiest days.", open: true },
   { id: 5, name: "Enugu Night Bites", category: "Snacks & Late Night", rating: 4.6, deliveryTime: "20–35", fee: 350, emoji: "🌙", tag: "Night", description: "We run till midnight. No excuses for hunger.", open: false },
 ];
 
